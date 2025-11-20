@@ -1,0 +1,23 @@
+{
+  "terminal.integrated.defaultProfile.windows": "Debian (WSL)",
+  "terminal.integrated.profiles.windows": {
+    "Debian (WSL)": {
+      "path": "C:\\Windows\\System32\\wsl.exe",
+      "args": [
+        "-d",
+        "Debian"
+      ],
+      "icon": "terminal-linux"
+    }
+  },
+  "terminal.integrated.automationProfile.windows": {
+    "path": "C:\\Windows\\System32\\wsl.exe",
+    "args": [
+      "-d",
+      "Debian"
+    ]
+  },
+  "terminal.integrated.useWslProfiles": true
+}
+
+
